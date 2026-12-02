@@ -1,0 +1,23 @@
+
+  {"moveSpeed": 310,
+  "gatherRadius": 72,
+  "playerStart": { "x": 690, "y": 560 },
+  "persistent_storage_config": {
+    "leaderboard": { "sort_ascending": false }
+  },
+  "nodes": [
+    { "id": "node_ch3cooh_lab", "chemId": "CH3COOH", "x": 840, "y": 440 },
+    { "id": "node_c2h5oh_town", "chemId": "C2H5OH", "x": 1160, "y": 560 },
+    { "id": "node_naoh_lab", "chemId": "NaOH", "x": 980, "y": 440 },
+    { "id": "node_ch3cooc2h5_lab", "chemId": "CH3COOC2H5", "x": 1120, "y": 440 },
+    { "id": "node_glucozo_town", "chemId": "Glucozo", "x": 1280, "y": 440 },
+    { "id": "node_agno3_lab", "chemId": "AgNO3", "x": 760, "y": 620 },
+    { "id": "node_hcl_town", "chemId": "HCl", "x": 540, "y": 820 },
+    { "id": "ore_fe_1", "chemId": "Fe", "x": 420, "y": 1020, "isOre": true, "oreHp": 3, "maxOreHp": 3 },
+    { "id": "ore_zn_1", "chemId": "Zn", "x": 560, "y": 1060, "isOre": true, "oreHp": 3, "maxOreHp": 3 },
+    { "id": "ore_al_1", "chemId": "Al", "x": 700, "y": 1030, "isOre": true, "oreHp": 3, "maxOreHp": 3 },
+    { "id": "ore_na_1", "chemId": "Na", "x": 840, "y": 1050, "isOre": true, "oreHp": 3, "maxOreHp": 3 },
+    { "id": "ore_s_1", "chemId": "S", "x": 490, "y": 1140, "isOre": true, "oreHp": 3, "maxOreHp": 3 },
+    { "id": "ore_chatbeo_1", "chemId": "ChatBeo", "x": 460, "y": 660, "isOre": true, "oreHp": 3, "maxOreHp": 3 }
+  ]
+}

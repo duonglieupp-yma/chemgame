@@ -1,0 +1,32 @@
+// Asset Map (Read-Only)
+// Edit assets in the Media tab.
+// Use these IDs alongside lib to reference assets in your code:
+//
+// Example: lib.getAsset["player_sprite"]
+
+const assets = {
+  "player_sprite": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9d8710deb09f469e9d965baf0c9500ee.webp",
+    "type": "image"
+  },
+  "player_female_sprite": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/add4283275a543f0988cb818992e15ce.webp",
+    "type": "image"
+  },
+  "monster_sprite": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/eafb79da02f24c4b928797514fa8bb2d.webp",
+    "type": "image"
+  },
+  "tree_sprite": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f257c7a07f2b408db578159c36252ba0.webp",
+    "type": "image"
+  },
+  "house_sprite": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/704f927a41164bb1bd668238ca2d7372.webp",
+    "type": "image"
+  },
+  "flask_sprite": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/96689d42074f483c88032395f2f17b99.webp",
+    "type": "image"
+  }
+};
